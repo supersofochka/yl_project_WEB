@@ -1,5 +1,5 @@
 flask
-wtforms
+flask-wtf
+wtforms>=3
 sqlalchemy
 werkzeug
-flask-wtf
