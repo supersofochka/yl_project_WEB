@@ -1,0 +1,8 @@
+# IDE and OS
+.idea/
+.DS_Store
+
+# Python
+__pycache__/
+venv/
+.venv/
